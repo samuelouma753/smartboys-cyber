@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMARTBOYS CYBER</title>
+    <meta name="description" content="SMARTBOYS CYBER – Professional cyber services including printing, online services, academic support, electronic repair, and digital solutions.">
+    <style>
+        /* Animated Tech-Celestial Background with Light Blue Stars */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            color: #fff;
+            background: black;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(lightblue 1px, transparent 1px) repeat;
+            background-size: 50px 50px;
+            animation: moveStars 120s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes moveStars {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(-50%, -50%); }
+        }
+
+        header {
+            background: rgba(10,37,64,0.8);
+            color: white;
+            padding: 20px 10px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header img {
+            max-width: 120px;
+            width: 25%;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 12px;
+        }
+
+        @media only screen and (max-width: 768px) { header img { max-width: 100px; width: 30%; } }
+        @media only screen and (max-width: 480px) { header img { max-width: 80px; width: 40%; } }
+
+        nav {background: rgba(16,42,67,0.95); padding: 12px; text-align: center; display: none; border-bottom: 3px solid #00c6ff; position: relative; z-index: 999;} nav a {color:#fff; margin:10px; text-decoration:none; font-weight:bold; cursor:pointer; display:inline-block; padding:8px 14px; border-radius:20px; border:2px solid transparent; transition:background 0.3s, transform 0.3s, box-shadow 0.3s;} 
+nav a:nth-child(1){border-color:#00c6ff;} 
+nav a:nth-child(2){border-color:#ffd200;} 
+nav a:nth-child(3){border-color:#00ff88;} 
+nav a:hover{transform:translateY(-2px); box-shadow:0 4px 12px rgba(0,0,0,0.4);} 
+nav a:nth-child(1):hover{background:rgba(0,198,255,0.2);} 
+nav a:nth-child(2):hover{background:rgba(255,210,0,0.2);} 
+nav a:nth-child(3):hover{background:rgba(0,255,136,0.2);}
+
+        section {padding: 40px 20px; max-width: 1000px; margin: 30px auto; background: rgba(0,0,0,0.6); border-radius: 12px; border: 2px solid transparent; opacity: 0; transform: translateY(20px); animation: fadeIn 1s forwards;} #about {border-color: #00c6ff;} #services {border-color: #ffd200;} #contact {border-color: #00ff88;}
+        #about, #services, #contact { scroll-margin-top: 70px; }
+        #contact {background: #28a745; border-radius: 12px; padding: 40px 20px;}
+        h2 {color: #f0f0f0;}
+        h3 {font-weight: 700; color: #f0f0f0;}
+
+        @keyframes fadeIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .services {display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;}
+        .card {padding: 20px; border-radius: 12px; color: white; box-shadow: 0 2px 12px rgba(0,0,0,0.12); transition: transform 0.5s, box-shadow 0.5s; cursor: pointer; border: 2px solid rgba(255,255,255,0.4); position: relative;}
+.card img.service-img {display: none; margin-top: 15px; border-radius: 10px;}
+.card.active img.service-img {display: block;}
+        .card:hover {transform: translateY(-10px) scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.4);}
+        .card1 {background: linear-gradient(135deg, #ff6b6b, #fcb045);}
+        .card2 {background: linear-gradient(135deg, #6a11cb, #2575fc);}
+        .card3 {background: linear-gradient(135deg, #ff9a9e, #fad0c4);}
+        .card4 {background: linear-gradient(135deg, #43cea2, #185a9d);}
+        .card5 {background: linear-gradient(135deg, #f7971e, #ffd200);}
+        .card6 {background: linear-gradient(135deg, #00c6ff, #0072ff);}
+        .card7 {background: linear-gradient(135deg, #7f00ff, #e100ff);}
+
+        .attributes-list {list-style: none; padding: 0;}
+        .attributes-list li {background: rgba(255,255,255,0.1); margin-bottom: 10px; padding: 12px 15px; border-left: 4px solid #1d72b8; font-size: 15px;}
+        .btn, .whatsapp-btn {display: inline-block; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold;}
+        .btn {background: #1d72b8; color: white;}
+        .whatsapp-btn {background: #25D366; color: white; margin-top: 10px;}
+
+        footer {background: rgba(10,37,64,0.85); color: white; text-align: center; padding: 20px; margin-top: 40px; border-radius: 0 0 12px 12px; border-top: 3px solid #7f00ff;}
+        img {max-width: 100%; border-radius: 12px; margin-bottom: 20px;}
+
+        .map-container {margin-top: 20px; border-radius: 12px; overflow: hidden;}
+        form {display: flex; flex-direction: column; gap: 15px; margin-top: 20px;}
+        input, textarea {padding: 10px; border-radius: 6px; border: none; font-size: 14px;}
+        input[type=submit] {background-color: #1d72b8; color: white; cursor: pointer; transition: background 0.3s;}
+        input[type=submit]:hover {background-color: #155d9b;}
+    /* ADVANCED ANIMATIONS */
+.reveal {opacity:0; transform:translateY(40px); transition:opacity 0.8s ease, transform 0.8s ease;}
+.reveal.active {opacity:1; transform:translateY(0);}
+.free-wifi {
+    text-align: center;
+    margin: 20px 0;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 2px dashed #00c6ff;
+}
+
+.free-wifi img {
+    max-width: 80px;
+    margin-bottom: 10px;
+}
+
+.free-wifi p {
+    color: #fff;
+    font-weight: bold;
+    margin: 0;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://media-mba2-1.cdn.whatsapp.net/v/t61.24694-24/608056920_2227261071442006_8846727887007440999_n.jpg?ccb=11-4&oh=01_Q5Aa3gF_z88dcfsfto89LvBZQhhShxBkOgscjLkpyaKwM_O1Mg&oe=6985F8EC&_nc_sid=5e03e0&_nc_cat=103" alt="SMARTBOYS CYBER Logo">
+    <h1>SMARTBOYS CYBER</h1>
+    <p>Reliable Digital & Cyber Services</p>
+    <button type="button" class="btn" onclick="toggleNav()">☰ Menu</button>
+</header>
+
+<nav>
+    <a onclick="scrollToSection('about')">About</a>
+    <a onclick="scrollToSection('services')">Services</a>
+    <a onclick="scrollToSection('contact')">Contact</a>
+</nav>
+
+<section id="about" class="reveal">
+    <h2>About Us</h2>
+    <p>SMARTBOYS CYBER is a professional cyber café providing fast, reliable, and affordable digital services. We specialize in online applications, academic support, printing solutions, electronic repair, and general ICT assistance for individuals, students, and businesses.</p>
+</section>
+
+<section id="services" class="reveal">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card card1" onclick="toggleImage(this)">
+<h3>Printing & Photocopying</h3>
+<p>Black & white and color printing, scanning, and photocopy services.</p>
+<img class="service-img" src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" alt="Printing Service">
+</div>
+        <div class="card card2" onclick="toggleImage(this)">
+<h3>Online Services</h3>
+<p>KRA PIN, NHIF, NSSF, HELB, KUCCPS, eCitizen applications.</p>
+<img class="service-img" src="C:\Users\AYIEKO CYBER II\Downloads\Online government services in Kenya.png" alt="Online Services">
+</div>
+        <div class="card card3" onclick="toggleImage(this)">
+<h3>Academic Support</h3>
+<p>Assignments, research typing, formatting, and CV writing.</p>
+<img class="service-img" src="C:\Users\AYIEKO CYBER II\Downloads\Academic support services illustration.png" alt="Academic Support">
+</div>
+        <div class="card card4" onclick="toggleImage(this)">
+<h3>Internet & Email</h3>
+<p>Fast browsing, email setup, document uploads and downloads.</p>
+<img class="service-img" src="C:\Users\AYIEKO CYBER II\Downloads\ChatGPT Image Feb 2, 2026, 12_55_33 PM.png" alt="Internet Service">
+</div>
+        <div class="card card5" onclick="toggleImage(this)">
+<h3>Graphic Design</h3>
+<p>Posters, banners, certificates, and basic branding materials.</p>
+<img class="service-img" src="-232111445657C:\Users\AYIEKO CYBER II\Downloads\ChatGPT Image Feb 2, 2026, 12_57_08 PM.png" alt="Graphic Design">
+</div>
+        <div class="card card6" onclick="toggleImage(this)">
+<h3>Lamination & Binding</h3>
+<p>Professional document finishing services.</p>
+<img class="service-img" src="C:\Users\AYIEKO CYBER II\Downloads\ChatGPT Image Feb 2, 2026, 01_04_07 PM.png" alt="Lamination & Binding">
+</div>
+        <div class="card card7" onclick="toggleImage(this)">
+<h3>Electronic Repair</h3>
+<p>Repair and maintenance of computers, printers, accessories, and basic electronic devices.</p>
+<img class="service-img" src="C:\Users\AYIEKO CYBER II\Downloads\file_00000000bb9c71f5b338aff7d4f51b5a.png" alt="Electronic Repair">
+<a class="whatsapp-btn" href="https://wa.me/254743607593" target="_blank">Request via WhatsApp</a>
+</div>
+    </div>
+</section>
+
+<section id="contact" class="reveal">
+    <h2>Contact Us</h2>
+    <p><strong>Location:</strong> Kisii University Main Campus Main Gate</p>
+
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=Kisii+University+Main+Gate&output=embed"
+            width="100%"
+            height="300"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <p><strong>Phone:</strong> +254743607593</p>
+    <p><strong>Email:</strong> ayiekocyber@gamil.com</p>
+
+    <!-- Contact Form -->
+    <!-- Contact Form (Formspree Backend) -->
+<form action="https://formspree.io/f/mojdgygr" method="POST" onsubmit="sendWhatsAppCopy()">
+    <label>
+        Your Email:
+        <input type="email" name="email" placeholder="your@email.com" required>
+    </label>
+
+    <label>
+        Your Message:
+        <textarea name="message" rows="5" placeholder="Type your message here..." required></textarea>
+    </label>
+
+    <button type="submit" class="btn">Send via Email</button>
+    <button type="button" class="whatsapp-btn" onclick="sendWhatsAppOnly()">Send via WhatsApp</button>
+</form>
+<!-- Free Wi-Fi Section -->
+<div class="free-wifi">
+    <img src="C:\Users\AYIEKO CYBER II\AppData\Local\Microsoft\Windows\INetCache\IE\1O7Q7UJ9\file_000000004fd071f59010677f32561767_(1)_(1)_(1)[1].png" alt="Free Wi-Fi Available" />
+    <p>Free Wi-Fi for all our customers</p>
+</div>
+
+</section>
+POST /api/mpesa/stk
+<footer>
+    <p>&copy; 2026 SMARTBOYS CYBER. All Rights Reserved.</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+function toggleImage(card){ card.classList.toggle('active'); }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        window.scrollToSection = function(id) {
+            const element = document.getElementById(id);
+            const nav = document.querySelector('nav');
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+                if (nav) nav.style.display = 'none';
+            } else {
+                console.warn('Section with id "' + id + '" not found.');
+            }
+        };
+
+        window.toggleNav = function() {
+            const nav = document.querySelector('nav');
+            if (!nav) {
+                console.error('Navigation element not found');
+                return;
+            }
+            if (nav.style.display === '' || nav.style.display === 'none') {
+                nav.style.display = 'block';
+            } else {
+                nav.style.display = 'none';
+            }
+        };
+    });
+// REVEAL ON SCROLL (INTERSECTION OBSERVER)
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){ entry.target.classList.add('active'); }
+  });
+}, { threshold: 0.2 });
+reveals.forEach(r => observer.observe(r));
+function sendWhatsAppOnly(){
+  const email = document.querySelector('input[name="email"]').value;
+  const message = document.querySelector('textarea[name="message"]').value;
+  const text = encodeURIComponent(`Email: ${email}
+Message: ${message}`);
+  window.open(`https://wa.me/254743607593?text=${text}`, '_blank');
+}
+
+function sendWhatsAppCopy(){
+  const email = document.querySelector('input[name="email"]').value;
+  const message = document.querySelector('textarea[name="message"]').value;
+  const text = encodeURIComponent(`NEW WEBSITE MESSAGE
+Email: ${email}
+Message: ${message}`);
+  window.open(`https://wa.me/254743607593?text=${text}`, '_blank');
+}
+</script>
+
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GA_MEASUREMENT_ID');
+</script>
+
+</body>
+</html>
